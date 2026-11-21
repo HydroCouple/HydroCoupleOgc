@@ -279,7 +279,7 @@ TEST(WfsRequestTest, TheGroundAskedForIsWrittenInTheOrderTheServerReadsIt)
   EXPECT_EQ(box.at(4), QStringLiteral("urn:ogc:def:crs:EPSG::4326"));
 
   // The same ground in the projected national grid, which is easting
-  // first however geographic its neighbours are.
+  // first however geographic its neighbors are.
   WfsGetFeatureRequest projected =
     buildingsIn(QStringLiteral("urn:ogc:def:crs:EPSG::28992"));
   projected.extent = QRectF(QPointF(80000.0, 440000.0),
@@ -345,7 +345,7 @@ TEST(WfsRequestTest, ARequestThatCouldNotBeAnsweredIsNotBuilt)
       .isEmpty());
 }
 
-// ── and it is recognised as a service at all ────────────────────────────────
+// ── and it is recognized as a service at all ────────────────────────────────
 
 TEST(WfsRequestTest, AFeatureServiceIsRecognisedFromItsAddressAndItsAnswer)
 {

@@ -40,7 +40,7 @@ namespace HydroCouple::Ogc
    *
    * \param crs The system, in any of the spellings services use.
    * \returns Whether latitude is written first. False for anything not
-   *          recognised, which is the safer wrong answer: it is the order
+   *          recognized, which is the safer wrong answer: it is the order
    *          every pre-1.3.0 service used and the order every projected
    *          system uses.
    */

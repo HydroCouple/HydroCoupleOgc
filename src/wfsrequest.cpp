@@ -14,7 +14,7 @@ namespace HydroCouple::Ogc
 {
   namespace
   {
-    //! \returns \a value with enough digits for a metre-scale request.
+    //! \returns \a value with enough digits for a meter-scale request.
     QString coordinate(double value)
     {
       return QString::number(value, 'f', 6);

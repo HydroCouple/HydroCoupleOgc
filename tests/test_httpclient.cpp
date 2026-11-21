@@ -8,7 +8,7 @@
  * These gates talk HTTP to a server that runs inside the test process and
  * listens on the loopback interface. Nothing here reaches the internet: a
  * test that depended on a public server would be a test that fails on a
- * train, and the behaviour worth gating — that one ask is made once, that a
+ * train, and the behavior worth gating — that one ask is made once, that a
  * caller can withdraw without disturbing the others, that a refusal still
  * carries what the server said — is about this client and not about any
  * particular server.

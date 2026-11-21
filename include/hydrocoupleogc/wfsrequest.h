@@ -67,7 +67,7 @@ namespace HydroCouple::Ogc
    * more than WMS's does: 2.0.0 asks by TYPENAMES and limits by COUNT,
    * while 1.1.0 and 1.0.0 ask by TYPENAME and limit by MAXFEATURES. A
    * request in the wrong dialect is not refused — a server that does not
-   * recognise MAXFEATURES ignores it and returns everything it has.
+   * recognize MAXFEATURES ignores it and returns everything it has.
    *
    * A bounding box is written in the authority's axis order from 1.1.0 on,
    * exactly as a WMS 1.3.0 one is, and 2.0.0 appends the system to the box

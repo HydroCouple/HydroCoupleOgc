@@ -100,7 +100,7 @@ namespace HydroCouple::Ogc
        *
        * Off until set: a library that starts writing to a user's disk
        * because it was linked has overstepped. Capabilities documents and
-       * tiles both carry cache headers worth honouring, and honouring them
+       * tiles both carry cache headers worth honoring, and honoring them
        * is what keeps a re-opened project from re-fetching a basemap.
        */
       void setCacheDirectory(const QString &path, qint64 maximumBytes = 0);

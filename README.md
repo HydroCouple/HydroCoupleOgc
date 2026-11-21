@@ -78,7 +78,7 @@ covers all subsequent contributions, so you only sign once. Corporate
 contributors should additionally submit a CCLA per
 [CLA §6](CLA.md#6-corporate-contributors).
 
-## Licence
+## License
 
 LGPL-3.0-or-later, and deliberately so. This library is linked by
 HydroCoupleComposer (LGPL) and by openswmm.gui (GPL); weak copyleft is what
