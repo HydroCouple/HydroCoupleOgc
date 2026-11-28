@@ -1,8 +1,8 @@
 # HydroCoupleOgc
 
 OGC web service clients — WMS, WMTS, WCS, WFS, XYZ and ArcGIS REST — shared by
-[HydroCoupleComposer](../HydroCoupleComposer) and
-[openswmm.gui](../openswmm.gui).
+[HydroCoupleComposer](https://github.com/HydroCouple/HydroCoupleComposer) and
+[openswmm.gui](https://github.com/HydroCouple/openswmm.gui).
 
 Qt only, deliberately. In both consuming projects GDAL is built without curl:
 `/vsicurl` and `CPLHTTPFetch` are stubs and the WMS/WCS/WFS drivers are not
